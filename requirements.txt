@@ -1,0 +1,2 @@
+# O sistema utiliza bibliotecas nativas do Python 3.9+ (tkinter, sqlite3, unittest, re)
+# Nenhuma dependência externa obrigatória é necessária para execução básica.
